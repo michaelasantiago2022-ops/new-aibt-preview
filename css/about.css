@@ -772,6 +772,67 @@ textarea {
   line-height: 1.75;
 }
 
+/* Staff – extended team layout */
+.staff-grid { align-items: start; }
+.staff-image {
+  position: relative;
+  background: linear-gradient(135deg, var(--brand), var(--accent));
+}
+.staff-initials {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  opacity: 0.9;
+}
+.staff-image img {
+  position: absolute;
+  inset: 0;
+}
+.staff-email {
+  display: block;
+  margin: 0 0 16px;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+.staff-email:hover { text-decoration: underline; }
+.staff-bio p + p { margin-top: 12px; }
+.staff-bio.is-collapsed {
+  position: relative;
+  max-height: 8.75em;
+  overflow: hidden;
+}
+.staff-bio.is-collapsed::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 3.5em;
+  background: linear-gradient(to bottom, rgba(255,255,255,0), #ffffff);
+  pointer-events: none;
+}
+.staff-toggle {
+  margin-top: 14px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--brand);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.staff-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
 /* Contact CTA */
 
 .staff-contact {
@@ -1142,4 +1203,14 @@ textarea {
   .feature {
     padding: 28px;
   }
+}
+
+/* AEG logo strip */
+.aeg-strip {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin-top: 36px;
+  object-fit: contain;
 }

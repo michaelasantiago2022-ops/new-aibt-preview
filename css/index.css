@@ -1688,6 +1688,24 @@ textarea {
   font-size: 34px;
 }
 
+/* Partner logo images */
+.partner-logo {
+  justify-content: flex-start;
+  min-width: 0;
+}
+.partner-logo img {
+  display: block;
+  width: auto;
+  max-width: 180px;
+  height: auto;
+  max-height: 75px;
+  object-fit: contain;
+}
+.partner-logo span {
+  font-size: 28px;
+  line-height: 1.1;
+}
+
 /* Partner information */
 
 .partner-card h3 {
