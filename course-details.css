@@ -42,3 +42,51 @@
 .pathway-note{margin-top:28px}
 @media(max-width:850px){.fee-grid{grid-template-columns:1fr 1fr}.requirements-grid{grid-template-columns:1fr}.career-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.fee-grid,.unit-grid,.career-grid{grid-template-columns:1fr}.intake-strip{flex-direction:column}.unit-item{flex-direction:column;gap:5px}.fee-card{padding:23px}}
+
+/* =====================================================
+   AIBT GLOBAL DESIGN CONSISTENCY
+   Shared content grid and Figtree typography, matched to
+   the EXPLORE AIBT section in index.html.
+===================================================== */
+:root {
+  --site-content-width: 1180px;
+  --site-page-gutter: 24px;
+  --site-font: 'Figtree', Arial, Helvetica, sans-serif;
+}
+html, body {
+  font-family: var(--site-font) !important;
+}
+body :is(h1,h2,h3,h4,h5,h6,p,a,button,input,select,textarea,label,span,strong,em,small,li,dt,dd,th,td,summary,blockquote) {
+  font-family: var(--site-font) !important;
+}
+.container,
+.course-hero-inner,
+#aibt-city-feature-v1 .acf-shell {
+  width: min(var(--site-content-width), calc(100% - (var(--site-page-gutter) * 2))) !important;
+  max-width: var(--site-content-width) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+/* Keep all section headings and their content aligned to the same grid. */
+.section-head,
+.section-heading,
+.section-intro,
+#aibt-city-feature-v1 .acf-header {
+  box-sizing: border-box;
+}
+.section-head {
+  width: 100%;
+}
+#aibt-city-feature-v1 .acf-header {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+#aibt-city-feature-v1,
+#aibt-city-feature-v1 * {
+  font-family: var(--site-font) !important;
+}
+@media (max-width: 620px) {
+  :root { --site-page-gutter: 16px; }
+}
