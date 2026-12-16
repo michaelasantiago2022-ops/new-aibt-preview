@@ -479,3 +479,6 @@ textarea{resize:vertical}
     padding: 28px;
   }
 }
+/* Campus card photos */
+.campus-photo{display:block;width:calc(100% + 68px);max-width:none;height:240px;object-fit:cover;margin:-34px -34px 24px}
+@media(max-width:620px){.campus-photo{width:calc(100% + 50px);height:200px;margin:-25px -25px 20px}}
