@@ -1092,3 +1092,16 @@ body :is(h1,h2,h3,h4,h5,h6,p,a,button,input,select,textarea,label,span,strong,em
 @media (max-width: 620px) {
   :root { --site-page-gutter: 16px; }
 }
+
+
+/* Keep the contact strip and main navigation visible together while scrolling. */
+.sticky-header-group {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.sticky-header-group .site-header {
+  position: relative;
+  top: auto;
+  z-index: auto;
+}
