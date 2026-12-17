@@ -103,3 +103,12 @@ body :is(h1,h2,h3,h4,h5,h6,p,a,button,input,select,textarea,label,span,strong,em
   top: auto;
   z-index: auto;
 }
+
+/* Keep the section bar directly below the sticky header at every screen size */
+.course-anchor-wrap {
+  top: var(--header-h, 124px);
+}
+
+html {
+  scroll-padding-top: calc(var(--header-h, 124px) + 56px);
+}

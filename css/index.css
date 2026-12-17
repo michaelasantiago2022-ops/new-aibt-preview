@@ -734,10 +734,10 @@ textarea {
 #aibt-city-feature-v1 .acf-title {
   margin: 0 0 13px;
   color: #E11B22;
-  font-size: 36px;
+  font-size: clamp(2rem, 4vw, 3.2rem);
   font-weight: 800;
-  line-height: 1.24;
-  letter-spacing: -.8px;
+  line-height: 1.12;
+  letter-spacing: -.035em;
 }
 
 #aibt-city-feature-v1 .acf-intro {
@@ -745,7 +745,7 @@ textarea {
   max-width: none;
   margin: 0;
   color: var(--acf-body);
-  font-size: 15.5px;
+  font-size: 1rem;
   line-height: 1.8;
 }
 
@@ -1031,14 +1031,6 @@ textarea {
     margin-bottom: 28px;
   }
 
-  #aibt-city-feature-v1 .acf-title {
-    font-size: 28px;
-  }
-
-  #aibt-city-feature-v1 .acf-intro {
-    font-size: 14.5px;
-  }
-
   #aibt-city-feature-v1 .acf-card {
     border-radius: 15px;
   }
@@ -1079,10 +1071,6 @@ textarea {
 @media screen and (max-width:380px) {
   #aibt-city-feature-v1 .acf-shell {
     width: calc(100% - 26px) !important;
-  }
-
-  #aibt-city-feature-v1 .acf-title {
-    font-size: 25px;
   }
 
   #aibt-city-feature-v1 .acf-item {
@@ -1585,24 +1573,24 @@ textarea {
   display: block;
   margin-bottom: 18px;
   color: #E11B22;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .13em;
 }
 
 .partners-header h2 {
   margin: 0 0 20px;
   color: #e11b22;
-  font-size: clamp(34px, 4vw, 52px);
+  font-size: clamp(2rem, 4vw, 3.2rem);
   line-height: 1.12;
-  letter-spacing: -1.5px;
+  letter-spacing: -.035em;
 }
 
 .partners-header p {
   max-width: 580px;
   margin: 0;
   color: #666;
-  font-size: 16px;
+  font-size: 1rem;
   line-height: 1.8;
 }
 
@@ -1789,10 +1777,6 @@ textarea {
 }
 
 @media (max-width:480px) {
-  .partners-header h2 {
-    font-size: 34px;
-  }
-
   .partners-section .container {
     padding: 0 20px;
   }
@@ -1995,4 +1979,38 @@ body :is(h1,h2,h3,h4,h5,h6,p,a,button,input,select,textarea,label,span,strong,em
   position: relative;
   top: auto;
   z-index: auto;
+}
+
+/* HOMEPAGE HERO VIDEO */
+.hero-bg-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+/* Light overlay: darker behind the text, clearer on the right */
+.hero.hero-video:before {
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(10,14,26,.68) 0%, rgba(10,14,26,.48) 50%, rgba(10,14,26,.22) 100%);
+}
+
+.hero-video .hero-content {
+  text-shadow: 0 1px 8px rgba(0,0,0,.45);
+}
+
+.hero-video .hero-content .button {
+  text-shadow: none;
+}
+
+.hero.hero-video .eyebrow {
+  color: #fff;
+}
+
+@media (max-width:620px) {
+  .hero.hero-video:before {
+    background: rgba(10,14,26,.55);
+  }
 }

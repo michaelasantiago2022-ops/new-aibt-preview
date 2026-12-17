@@ -1105,3 +1105,67 @@ body :is(h1,h2,h3,h4,h5,h6,p,a,button,input,select,textarea,label,span,strong,em
   top: auto;
   z-index: auto;
 }
+
+/* SCHOLARSHIPS */
+.scholarship-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.scholarship-actions .button-outline:hover {
+  background: var(--brand);
+}
+
+.scholarship-dates {
+  margin-top: 48px;
+}
+
+.scholarship-dates > p {
+  margin: 16px 0 0;
+  color: var(--muted);
+}
+
+/* SECONDARY STICKY NAVIGATION (matches course pages) */
+html {
+  scroll-padding-top: calc(var(--header-h, 124px) + 56px);
+}
+
+.course-anchor-wrap {
+  position: sticky;
+  top: var(--header-h, 124px);
+  z-index: 40;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 8px 22px rgba(46,44,112,.04);
+}
+
+.course-anchor {
+  display: flex;
+  gap: clamp(18px, 4vw, 48px);
+  overflow-x: auto;
+  white-space: nowrap;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.course-anchor a {
+  font-size: .88rem;
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.course-anchor a:hover {
+  color: var(--accent);
+}
+
+/* AGENT LIST */
+.course-anchor a[aria-current="page"] { color: var(--accent); }
+.agent-filters { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 12px; }
+.agent-filters input, .agent-filters select { font: inherit; padding: 12px 14px; border: 1px solid var(--line); border-radius: 7px; background: #fff; color: var(--text); }
+.agent-filters input { flex: 1 1 260px; }
+.agent-table { max-height: 560px; overflow: auto; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 20px; }
+.agent-table table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.agent-table th, .agent-table td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--line); }
+.agent-table th { position: sticky; top: 0; background: var(--pale); color: var(--brand); }

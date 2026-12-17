@@ -1,0 +1,18 @@
+/* Shared footer */
+.site-footer { background: #eeedf6; padding: 58px 0 22px; }
+.site-footer .footer-grid { display: grid; grid-template-columns: 1.3fr 1.2fr 1.1fr 1fr; gap: 32px; align-items: start; }
+.site-footer h3 { font-size: 1rem; line-height: 1.35; margin: 0 0 18px; }
+.site-footer a:not(.brand) { display: block; margin: 8px 0; font-size: .9rem; overflow-wrap: anywhere; }
+.site-footer .footer-logo { width: 145px; max-height: 50px; object-fit: contain; margin: 0 0 18px -7px; }
+.site-footer .aeg .footer-logo { display: block; margin: 6px 0 0 -7px; }
+.site-footer .campus { margin: 0 0 6px; }
+.site-footer .campus ~ .campus { margin-top: 20px; }
+.site-footer .socials { display: flex; flex-wrap: wrap; gap: 16px; }
+@media (max-width: 900px) { .site-footer .footer-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .site-footer .footer-grid { grid-template-columns: 1fr; } }
+.site-footer .nrt-logo { display: block; width: 80px; height: auto; margin: 12px 0; }
+.site-footer a.contact:not(.brand) { display:flex; align-items:center; gap:10px; }
+.site-footer .icon { width:16px; height:16px; flex:none; }
+.site-footer .socials a:not(.brand) { display:grid; place-items:center; width:38px; height:38px; border-radius:50%; background:#fff; transition:transform .2s, box-shadow .2s; }
+.site-footer .socials a:hover { transform:translateY(-3px); box-shadow:0 6px 14px rgba(46,44,112,.18); }
+.site-footer .socials .icon { width:18px; height:18px; }
