@@ -16,3 +16,11 @@
 .site-footer .socials a:not(.brand) { display:grid; place-items:center; width:38px; height:38px; border-radius:50%; background:#fff; transition:transform .2s, box-shadow .2s; }
 .site-footer .socials a:hover { transform:translateY(-3px); box-shadow:0 6px 14px rgba(46,44,112,.18); }
 .site-footer .socials .icon { width:18px; height:18px; }
+
+/* Footer palette from footer reference */
+.site-footer.site-footer{background:#22232f;color:#fff}
+.site-footer.site-footer h3{color:#b29758}
+.site-footer.site-footer p,.site-footer.site-footer .small,.site-footer.site-footer a:not(.brand){color:#fff}
+.site-footer.site-footer a:not(.brand):hover{color:#b29758}
+.site-footer.site-footer .legal{border-top-color:#3d3e4a;color:#b29758}
+.site-footer.site-footer .contact .icon{filter:brightness(0) invert(1)}

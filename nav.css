@@ -1,0 +1,25 @@
+.site-footer .socials{gap:6px}
+.site-footer .socials a:not(.brand){margin:0}
+.dd{position:absolute;top:100%;left:50%;transform:translateX(-50%);width:min(1180px,calc(100vw - 24px));max-height:calc(100vh - 130px);overflow:auto;background:#fff;color:#34334f;border-radius:0 0 18px 18px;box-shadow:0 22px 50px rgba(23,23,31,.22);z-index:100;text-align:left}
+.dd-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding:24px 30px;color:#fff;background:radial-gradient(circle at 91% 5%,rgba(255,255,255,.18),transparent 34%),linear-gradient(120deg,#F04449,#E11B22 45%,#A81018)}
+.dd-head strong{display:block;font-size:1.4rem}.dd-head p{margin:4px 0 0;max-width:640px}
+.dd-actions{display:flex;gap:10px;flex-wrap:wrap}
+.dd .dd-btn{padding:11px 18px;border:1px solid rgba(255,255,255,.4);border-radius:8px;color:#fff;font-weight:700;background:rgba(0,0,0,.14)}
+.dd .dd-btn:hover{background:#fff;color:#A81018}
+.dd-body{display:grid;grid-template-columns:repeat(var(--cols),1fr)}
+.dd-col{padding:24px 28px;border-right:1px solid #e3e2ef;border-bottom:1px solid #e3e2ef}
+.dd h4{margin:0 0 12px;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:#E11B22}
+.dd-col a{display:block;padding:8px 0;font-weight:600;color:#23232e}
+.dd-links a::before{content:"→";color:#E11B22;margin-right:14px}
+.dd-col a:hover{color:#E11B22}
+.dd-col h3{margin:0 0 8px;font-size:1.1rem;line-height:1.3;color:#2e2c70}
+.dd-col p{margin:0 0 8px;font-size:.92rem;color:#64637e}
+@media(max-width:900px){.dd-body{grid-template-columns:1fr 1fr}.dd{max-height:65vh}}
+@media(max-width:620px){.dd-body{grid-template-columns:1fr}}
+.dd-item{display:flex;align-items:center;gap:4px;padding:24px 0;margin:-24px 0}
+.dd{visibility:hidden;opacity:0;transition:visibility 0s .25s,opacity 0s .25s;white-space:normal;text-transform:none;letter-spacing:normal;line-height:1.5;font-weight:400}
+.dd-item:hover>.dd,.dd-item:focus-within>.dd{visibility:visible;opacity:1;transition-delay:0s;z-index:101}
+.main-nav .dd a{font-size:.95rem;padding-left:0;padding-right:0;margin:0;white-space:normal}
+.main-nav .dd a::after{content:none}
+.main-nav .dd a.dd-btn{padding:11px 18px}
+.dd-toggle{cursor:pointer;padding:2px 4px}
