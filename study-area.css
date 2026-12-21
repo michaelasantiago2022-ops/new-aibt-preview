@@ -211,7 +211,6 @@ p { margin: 0 0 16px; }
 .vet-feature-facts small{display:block;margin-top:15px;color:var(--muted);line-height:1.6}
 @media(max-width:850px){.vet-feature-grid{grid-template-columns:1fr;gap:25px}}
 
-
 /* Updated section header layout: label, title, then supporting text. */
 .section-head {
   display: block;
@@ -231,7 +230,6 @@ p { margin: 0 0 16px; }
   color: var(--muted);
   line-height: 1.8;
 }
-
 
 /* =====================================================
    CONSISTENT SITE-WIDE CONTENT ALIGNMENT
@@ -315,7 +313,6 @@ body :is(h1,h2,h3,h4,h5,h6,p,a,button,input,select,textarea,label,span,strong,em
 @media (max-width: 620px) {
   :root { --site-page-gutter: 16px; }
 }
-
 
 /* Keep the contact strip and main navigation visible together while scrolling. */
 .sticky-header-group {

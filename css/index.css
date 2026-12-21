@@ -1801,11 +1801,6 @@ textarea {
   background: var(--accent);
 }
 
-
-
-
-
-
 /* =========================================
    STUDENTS SPEAK
    Reusing About Page Staff Card Styling
@@ -1863,7 +1858,6 @@ textarea {
   }
 }
 
-
 /* Updated section header layout: label, title, then supporting text. */
 .section-head {
   display: block;
@@ -1883,7 +1877,6 @@ textarea {
   color: var(--muted);
   line-height: 1.8;
 }
-
 
 /* =====================================================
    CONSISTENT SITE-WIDE CONTENT ALIGNMENT
@@ -1967,7 +1960,6 @@ body :is(h1,h2,h3,h4,h5,h6,p,a,button,input,select,textarea,label,span,strong,em
 @media (max-width: 620px) {
   :root { --site-page-gutter: 16px; }
 }
-
 
 /* Keep the contact strip and main navigation visible together while scrolling. */
 .sticky-header-group {
