@@ -64,12 +64,12 @@ p{margin:0 0 16px}
 }
 
 .button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 22px;background:var(--accent);border:1px solid var(--accent);border-radius:7px;color:#fff;font-weight:700;transition:.2s}
-.button:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+.button:hover{ background: #A81018; border-color: #A81018; color: #fff; }
 .button-small{padding:11px 17px;font-size:.9rem}
 .button-outline{background:transparent;color:var(--brand);border-color:var(--brand)}
-.button-outline:hover{color:#fff}
+.button-outline:hover{ color: #fff; background: #E11B22; border-color: #E11B22; }
 .button-light{background:#fff;color:var(--brand);border-color:#fff}
-.button-light:hover{background:transparent;color:#fff;border-color:#fff}
+.button-light:hover{ background: #A81018; color: #fff; border-color: #A81018; }
 
 .eyebrow{display:block;color:var(--accent);font-size:.76rem;letter-spacing:.16em;font-weight:800;margin-bottom:16px}
 
@@ -96,7 +96,7 @@ p{margin:0 0 16px}
 .panel,.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .panel{padding:34px}
 .card{transition:transform .2s,border-color .2s}
-.card:hover{transform:translateY(-4px);border-color:#aaa8d0}
+.card:hover{ transform: translateY(-4px); border-color: #E11B22; }
 .card-body{padding:24px}
 .card p{color:var(--muted);font-size:.96rem}
 .card-link{color:var(--accent);font-weight:800}
@@ -381,8 +381,8 @@ textarea{resize:vertical}
 }
 
 .aibt-wa-options a:hover {
-  border-color: #2e2c70;
-  background: #f4f3fa;
+  border-color: #E11B22;
+  background: #FDEEEF;
 }
 
 .aibt-wa-icon {

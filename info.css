@@ -47,7 +47,7 @@ html {
 /* Equal card sizes and link hover */
 .info-grid { align-items:stretch; grid-auto-rows:1fr; }
 @media (min-width:901px) { .info-grid:has(> .panel:nth-child(2):last-child), .info-grid:has(> .panel:nth-child(4):last-child) { grid-template-columns:repeat(2,1fr); } }
-.link-list a, .panel p a, .alert a, details a { display:inline-block; text-decoration:underline transparent; text-underline-offset:4px; transition:color .2s, text-decoration-color .2s, transform .2s; }
+.link-list a, .panel p a, .alert a, details a { display:inline-block; text-decoration:none; text-underline-offset:4px; transition:color .2s, text-decoration-color .2s, transform .2s; }
 .link-list a:hover, .panel p a:hover, .alert a:hover, details a:hover, .link-list a:focus-visible { color:var(--accent); text-decoration-color:currentColor; transform:translateX(4px); }
 
 /* Life in Australia (students page) */

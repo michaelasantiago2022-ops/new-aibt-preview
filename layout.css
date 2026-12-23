@@ -39,3 +39,14 @@
 @media (min-width:1100px) {
   main .container > h2 + p, main .container > .lead, main .container > .section-intro { max-width:none !important; }
 }
+
+/* Text buttons (no background or border): same hover animation on every page */
+main :is(a.card-link, a.text-link, .course-card > a, .info-panel > a, .course-hero-aside > a:not(.button)),
+.main-nav .dd .dd-col a { width:fit-content; max-width:100%; text-decoration:none; text-underline-offset:4px; transition:color .2s, text-decoration-color .2s, transform .2s; }
+main :is(a.card-link, a.text-link, .course-card > a, .info-panel > a, .course-hero-aside > a:not(.button)) { display:inline-block; align-self:flex-start; }
+main :is(a.card-link, a.text-link, .course-card > a, .info-panel > a, .course-hero-aside > a:not(.button)):is(:hover, :focus-visible),
+.main-nav .dd .dd-col a:is(:hover, :focus-visible) { color:#E11B22; text-decoration-color:currentColor; transform:translateX(4px); }
+/* Links that are already red go one shade darker */
+main :is(a.text-link, .course-card > a):is(:hover, :focus-visible) { color:#A81018 !important; }
+/* This one sits on a red-tinted hero, so it stays white to remain readable */
+main .course-hero-aside > a:not(.button):is(:hover, :focus-visible) { color:#fff !important; }

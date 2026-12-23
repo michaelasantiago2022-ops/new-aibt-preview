@@ -170,8 +170,8 @@ p {
 }
 
 .button:hover {
-  background: var(--brand);
-  border-color: var(--brand);
+  background: #A81018;
+  border-color: #A81018;
   color: #fff;
 }
 
@@ -188,6 +188,8 @@ p {
 
 .button-outline:hover {
   color: #fff;
+  background: #E11B22;
+  border-color: #E11B22;
 }
 
 .button-light {
@@ -197,9 +199,9 @@ p {
 }
 
 .button-light:hover {
-  background: transparent;
+  background: #A81018;
   color: #fff;
-  border-color: #fff;
+  border-color: #A81018;
 }
 
 /* EYEBROW */
@@ -349,7 +351,7 @@ p {
 
 .card:hover {
   transform: translateY(-4px);
-  border-color: #aaa8d0;
+  border-color: #E11B22;
 }
 
 .card-body {
@@ -886,8 +888,8 @@ textarea {
 }
 
 .aibt-wa-options a:hover {
-  border-color: #2e2c70;
-  background: #f4f3fa;
+  border-color: #E11B22;
+  background: #FDEEEF;
 }
 
 .aibt-wa-icon {
